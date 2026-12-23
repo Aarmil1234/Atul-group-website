@@ -9813,3 +9813,569 @@ select {
         width: 100%;
     }
 }
+
+/* =========================================
+   ESTATE PLANNING - S9 VENTURES
+========================================= */
+
+.estate-page {
+    --estate-navy: #142c4c;
+    --estate-gold: #c6a35e;
+    --estate-muted: #687586;
+    overflow: hidden;
+}
+
+/* HERO */
+
+.estate-hero {
+    padding: 85px 0;
+    background: #f7f8fa;
+}
+
+.estate-hero .container {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.estate-eyebrow {
+    color: var(--estate-gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.estate-hero h1 {
+    color: var(--estate-navy);
+    font-size: 47px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.estate-hero h1 span,
+.estate-section-heading h2 span,
+.estate-cta h2 span {
+    display: block;
+    color: var(--estate-gold);
+}
+
+.estate-hero h2 {
+    color: var(--estate-navy);
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.estate-hero-content > p {
+    color: var(--estate-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.estate-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.estate-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 23px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.estate-btn-primary {
+    color: #fff;
+    background: var(--estate-navy);
+}
+
+.estate-btn-primary:hover {
+    color: var(--estate-navy);
+    background: var(--estate-gold);
+    transform: translateY(-3px);
+}
+
+.estate-btn-outline {
+    color: var(--estate-navy);
+    border: 1px solid var(--estate-navy);
+}
+
+.estate-btn-outline:hover {
+    color: #fff;
+    background: var(--estate-navy);
+}
+
+.estate-hero-image {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.estate-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.estate-image-caption {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px;
+    color: #fff;
+    background: rgba(20, 44, 76, .94);
+    border-left: 3px solid var(--estate-gold);
+}
+
+.estate-image-caption i {
+    color: var(--estate-gold);
+    font-size: 25px;
+}
+
+.estate-image-caption strong,
+.estate-image-caption span {
+    display: block;
+}
+
+.estate-image-caption strong {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.estate-image-caption span {
+    color: #d0d8e2;
+    font-size: 11px;
+}
+
+
+/* INTRODUCTION */
+
+.estate-intro {
+    padding: 55px 0;
+    background: #fff;
+}
+
+.estate-intro .container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 950px;
+}
+
+.estate-intro-icon {
+    min-width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--estate-gold);
+    background: var(--estate-navy);
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.estate-intro-content h2 {
+    color: var(--estate-navy);
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.estate-intro-content p {
+    color: var(--estate-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* SECTION HEADINGS */
+
+.estate-section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.estate-section-heading h2 {
+    color: var(--estate-navy);
+    font-size: 35px;
+    line-height: 1.35;
+    margin: 15px 0;
+}
+
+.estate-section-heading > p {
+    color: var(--estate-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ADVANTAGES */
+
+.estate-advantages {
+    padding: 85px 0;
+    background: #f7f8fa;
+}
+
+.estate-advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.estate-advantage-card {
+    padding: 30px 23px;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-bottom: 3px solid transparent;
+    border-radius: 5px;
+    transition: .3s ease;
+}
+
+.estate-advantage-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--estate-gold);
+    box-shadow: 0 15px 35px rgba(20, 44, 76, .08);
+}
+
+.estate-card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--estate-gold);
+    background: var(--estate-navy);
+    border-radius: 5px;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.estate-advantage-card h3 {
+    color: var(--estate-navy);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.estate-advantage-card p {
+    color: var(--estate-muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* ADVISORY & EXECUTION */
+
+.estate-services {
+    padding: 90px 0;
+    background: #fff;
+}
+
+.estate-services-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.estate-services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.estate-service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.estate-service-number {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--estate-gold);
+    background: var(--estate-navy);
+    font-size: 14px;
+    font-weight: 800;
+    border-radius: 4px;
+}
+
+.estate-service-item h3 {
+    color: var(--estate-navy);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.estate-service-item p {
+    color: var(--estate-muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* SERVICE IMAGES */
+
+.estate-service-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.estate-visual-main,
+.estate-visual-secondary {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.estate-visual-main {
+    height: 290px;
+}
+
+.estate-visual-main img,
+.estate-visual-secondary img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s ease;
+}
+
+.estate-visual-main:hover img,
+.estate-visual-secondary:hover img {
+    transform: scale(1.04);
+}
+
+.estate-visual-label {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 18px;
+    color: #fff;
+    background: rgba(20, 44, 76, .94);
+    border-left: 3px solid var(--estate-gold);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.estate-visual-label i {
+    color: var(--estate-gold);
+    font-size: 19px;
+}
+
+.estate-visual-secondary {
+    height: 180px;
+}
+
+.estate-secondary-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 25px;
+    color: #fff;
+    text-align: right;
+    background: linear-gradient(90deg, transparent, rgba(20, 44, 76, .92));
+}
+
+.estate-secondary-content span {
+    color: var(--estate-gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.estate-secondary-content h3 {
+    max-width: 230px;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+
+/* CTA */
+
+.estate-cta {
+    padding: 85px 20px;
+    background: var(--estate-navy);
+    text-align: center;
+}
+
+.estate-cta-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    color: var(--estate-gold);
+    border: 1px solid var(--estate-gold);
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.estate-cta h2 {
+    color: #fff;
+    font-size: 38px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.estate-cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #c5cfdb;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.estate-btn-gold {
+    color: var(--estate-navy);
+    background: var(--estate-gold);
+}
+
+.estate-btn-gold:hover {
+    color: var(--estate-navy);
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* DISCLAIMER */
+
+.estate-disclaimer {
+    padding: 25px 0;
+    background: #f7f8fa;
+}
+
+.estate-disclaimer h4 {
+    color: var(--estate-navy);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.estate-disclaimer p {
+    color: #788494;
+    font-size: 11px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .estate-hero .container,
+    .estate-services-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .estate-advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .estate-hero-image {
+        height: 350px;
+    }
+
+    .estate-service-visual {
+        max-width: 650px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .estate-hero {
+        padding: 55px 0;
+    }
+
+    .estate-hero h1 {
+        font-size: 35px;
+    }
+
+    .estate-hero h2 {
+        font-size: 16px;
+    }
+
+    .estate-hero-image {
+        height: 260px;
+    }
+
+    .estate-hero-actions {
+        flex-direction: column;
+    }
+
+    .estate-hero-actions .estate-btn {
+        width: 100%;
+    }
+
+    .estate-intro .container {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .estate-advantages,
+    .estate-services {
+        padding: 60px 0;
+    }
+
+    .estate-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .estate-advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .estate-service-item {
+        gap: 14px;
+    }
+
+    .estate-service-number {
+        min-width: 40px;
+        height: 40px;
+    }
+
+    .estate-visual-main {
+        height: 230px;
+    }
+
+    .estate-visual-secondary {
+        height: 160px;
+    }
+
+    .estate-cta {
+        padding: 65px 15px;
+    }
+
+    .estate-cta h2 {
+        font-size: 28px;
+    }
+}
