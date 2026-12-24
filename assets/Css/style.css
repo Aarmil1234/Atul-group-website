@@ -10379,3 +10379,560 @@ select {
         font-size: 28px;
     }
 }
+
+/* =========================================
+   INSURANCE SOLUTIONS - S9 VENTURES
+========================================= */
+
+.ins-page {
+    --ins-navy: #142c4c;
+    --ins-gold: #c6a35e;
+    --ins-muted: #687586;
+    overflow: hidden;
+}
+
+/* HERO SECTION */
+
+.ins-hero {
+    padding: 85px 0;
+    background: #f7f8fa;
+}
+
+.ins-hero .container {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.ins-eyebrow {
+    color: var(--ins-gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ins-hero h1 {
+    color: var(--ins-navy);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.ins-hero h1 span,
+.ins-section-heading h2 span,
+.ins-importance-content h2 span {
+    display: block;
+    color: var(--ins-gold);
+}
+
+.ins-hero h2 {
+    color: var(--ins-navy);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.ins-hero-content > p {
+    color: var(--ins-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.ins-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.ins-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.ins-btn-primary {
+    color: #fff;
+    background: var(--ins-navy);
+}
+
+.ins-btn-primary:hover {
+    color: var(--ins-navy);
+    background: var(--ins-gold);
+    transform: translateY(-3px);
+}
+
+.ins-btn-outline {
+    color: var(--ins-navy);
+    border: 1px solid var(--ins-navy);
+}
+
+.ins-btn-outline:hover {
+    color: #fff;
+    background: var(--ins-navy);
+}
+
+.ins-hero-image {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.ins-hero-image img,
+.ins-importance-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ins-image-caption {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px;
+    color: #fff;
+    background: rgba(20, 44, 76, .94);
+    border-left: 3px solid var(--ins-gold);
+}
+
+.ins-image-caption > i {
+    color: var(--ins-gold);
+    font-size: 25px;
+}
+
+.ins-image-caption strong,
+.ins-image-caption span {
+    display: block;
+}
+
+.ins-image-caption strong {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.ins-image-caption span {
+    color: #d0d8e2;
+    font-size: 11px;
+}
+
+
+/* HOW IT WORKS */
+
+.ins-how {
+    padding: 75px 0;
+    background: #fff;
+}
+
+.ins-section-heading {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+.ins-section-heading h2 {
+    color: var(--ins-navy);
+    font-size: 36px;
+    line-height: 1.35;
+    margin: 15px 0;
+}
+
+.ins-section-heading > p {
+    color: var(--ins-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ins-how-content {
+    max-width: 900px;
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    margin: auto;
+    padding: 28px;
+    background: #f7f8fa;
+    border-left: 4px solid var(--ins-gold);
+}
+
+.ins-how-icon {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ins-gold);
+    background: var(--ins-navy);
+    font-size: 22px;
+    border-radius: 6px;
+}
+
+.ins-how-content h3 {
+    color: var(--ins-navy);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.ins-how-content p {
+    color: var(--ins-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* INSURANCE TYPES */
+
+.ins-types {
+    padding: 90px 0;
+    background: #f7f8fa;
+}
+
+.ins-types-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.ins-type-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 6px;
+    transition: .35s ease;
+}
+
+.ins-type-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(20, 44, 76, .09);
+}
+
+.ins-type-image {
+    height: 205px;
+    position: relative;
+    overflow: hidden;
+}
+
+.ins-type-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.ins-type-card:hover .ins-type-image img {
+    transform: scale(1.07);
+}
+
+.ins-type-image > span {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 7px 12px;
+    color: var(--ins-navy);
+    background: var(--ins-gold);
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 3px;
+}
+
+.ins-type-content {
+    position: relative;
+    padding: 30px 23px 25px;
+}
+
+.ins-type-icon {
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -55px;
+    margin-bottom: 20px;
+    position: relative;
+    color: var(--ins-gold);
+    background: var(--ins-navy);
+    border: 4px solid #fff;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.ins-type-content h3 {
+    color: var(--ins-navy);
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.ins-type-content p {
+    min-height: 115px;
+    color: var(--ins-muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.ins-type-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ins-navy);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.ins-type-content a:hover {
+    color: var(--ins-gold);
+    gap: 15px;
+}
+
+
+/* WHY INSURANCE */
+
+.ins-importance {
+    padding: 90px 0;
+    background: #fff;
+}
+
+.ins-importance .container {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.ins-importance-image {
+    height: 570px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.ins-image-overlay {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    padding: 23px;
+    color: #fff;
+    background: rgba(20, 44, 76, .94);
+    border-left: 3px solid var(--ins-gold);
+}
+
+.ins-image-overlay i {
+    color: var(--ins-gold);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.ins-image-overlay h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.ins-image-overlay p {
+    color: #d0d8e2;
+    font-size: 12px;
+    margin: 0;
+}
+
+.ins-importance-content h2 {
+    color: var(--ins-navy);
+    font-size: 36px;
+    line-height: 1.35;
+    margin: 15px 0;
+}
+
+.ins-importance-intro {
+    color: var(--ins-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.ins-benefit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.ins-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.ins-benefit > i {
+    color: var(--ins-gold);
+    font-size: 17px;
+    margin-top: 3px;
+}
+
+.ins-benefit h3 {
+    color: var(--ins-navy);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.ins-benefit p {
+    color: var(--ins-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* CTA */
+
+.ins-cta {
+    padding: 85px 20px;
+    background: var(--ins-navy);
+    text-align: center;
+}
+
+.ins-cta h2 {
+    color: #fff;
+    font-size: 39px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.ins-cta h2 span {
+    color: var(--ins-gold);
+}
+
+.ins-cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #c5cfdb;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.ins-btn-gold {
+    color: var(--ins-navy);
+    background: var(--ins-gold);
+}
+
+.ins-btn-gold:hover {
+    color: var(--ins-navy);
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* DISCLAIMER */
+
+.ins-disclaimer {
+    padding: 25px 0;
+    background: #f7f8fa;
+}
+
+.ins-disclaimer h4 {
+    color: var(--ins-navy);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.ins-disclaimer p {
+    color: #788494;
+    font-size: 11px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .ins-hero .container,
+    .ins-importance .container {
+        grid-template-columns: 1fr;
+    }
+
+    .ins-types-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ins-importance-image {
+        height: 420px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .ins-hero {
+        padding: 55px 0;
+    }
+
+    .ins-hero h1 {
+        font-size: 36px;
+    }
+
+    .ins-hero h2 {
+        font-size: 16px;
+    }
+
+    .ins-hero-image {
+        height: 260px;
+    }
+
+    .ins-how,
+    .ins-types,
+    .ins-importance {
+        padding: 60px 0;
+    }
+
+    .ins-section-heading h2,
+    .ins-importance-content h2 {
+        font-size: 28px;
+    }
+
+    .ins-how-content {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .ins-types-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ins-type-image {
+        height: 220px;
+    }
+
+    .ins-type-content p {
+        min-height: auto;
+    }
+
+    .ins-importance-image {
+        height: 330px;
+    }
+
+    .ins-cta {
+        padding: 65px 15px;
+    }
+
+    .ins-cta h2 {
+        font-size: 29px;
+    }
+
+    .ins-hero-actions .ins-btn {
+        width: 100%;
+    }
+}

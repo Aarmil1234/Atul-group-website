@@ -4193,9 +4193,9 @@ fieldset:disabled .btn {
 
 .dropdown-item.active,
 .dropdown-item:active {
-    color: #fff;
+    color: #000;
     text-decoration: none;
-    background-color: #e41779
+    background-color: #f4bb43
 }
 
 .dropdown-item.disabled,
