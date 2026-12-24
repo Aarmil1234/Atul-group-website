@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | S9 Ventures</title>
+
+    <link rel="stylesheet" href="../assets/Css/login.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<section class="auth-page">
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <div class="auth-wrapper">
+
+        <!-- LEFT CONTENT -->
+        <div class="auth-intro">
+
+            <span class="auth-tag">S9 VENTURES</span>
+
+            <h1>
+                Your Financial
+                <span>Journey Starts Here.</span>
+            </h1>
+
+            <p>
+                Build a stronger financial future with informed
+                decisions, structured strategies and trusted
+                investment guidance.
+            </p>
+
+            <div class="auth-benefits">
+
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Trusted Financial Guidance
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-chart-line"></i>
+                    Structured Wealth Solutions
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-handshake"></i>
+                    Long-Term Relationships
+                </div>
+
+            </div>
+
+            <div class="intro-footer">
+                A Unit of Atul Group
+            </div>
+
+        </div>
+
+        <!-- AUTHENTICATION CARD -->
+        <div class="auth-card">
+
+            <div class="card-heading">
+                <h2>Welcome to S9 Ventures</h2>
+                <p>Access your account or create a new one.</p>
+            </div>
+
+            <!-- TAB SWITCHER -->
+            <div class="auth-tabs">
+
+                <input type="radio" name="auth-tab"
+                       id="login-tab" checked>
+
+                <input type="radio" name="auth-tab"
+                       id="signup-tab">
+
+                <div class="tab-slider"></div>
+
+                <label for="login-tab">Login</label>
+                <label for="signup-tab">Sign Up</label>
+
+            </div>
+
+            <!-- FORMS -->
+            <div class="form-window">
+
+                <div class="form-slider">
+
+                    <!-- LOGIN FORM -->
+                    <form class="auth-form login-form"
+                          action="/login" method="POST">
+
+                        <div class="form-title">
+                            <h3>Welcome Back!</h3>
+                            <p>Please enter your login details.</p>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Email Address</label>
+
+                            <div class="input-box">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" name="email"
+                                       placeholder="Enter your email"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+
+                            <div class="input-box">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" name="password"
+                                       placeholder="Enter your password"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="form-options">
+
+                            <label>
+                                <input type="checkbox" name="remember">
+                                Remember me
+                            </label>
+
+                            <a href="/forgot-password">
+                                Forgot Password?
+                            </a>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Login to Account
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="switch-text">
+                            Don't have an account?
+                            <label for="signup-tab">Sign Up</label>
+                        </p>
+
+                    </form>
+
+
+                    <!-- SIGNUP FORM -->
+                    <form class="auth-form signup-form"
+                          action="/signup" method="POST">
+
+                        <div class="form-title">
+                            <h3>Create Your Account</h3>
+                            <p>Join S9 Ventures and get started.</p>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Full Name</label>
+
+                            <div class="input-box">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" name="fullName"
+                                       placeholder="Enter your full name"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Email Address</label>
+
+                            <div class="input-box">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" name="email"
+                                       placeholder="Enter your email"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Mobile Number</label>
+
+                            <div class="input-box">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" name="mobile"
+                                       placeholder="Enter mobile number"
+                                       pattern="[0-9]{10}"
+                                       maxlength="10" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+
+                            <div class="input-box">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password" name="password"
+                                       placeholder="Create a password"
+                                       minlength="6" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Confirm Password</label>
+
+                            <div class="input-box">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password"
+                                       name="confirmPassword"
+                                       placeholder="Confirm your password"
+                                       minlength="6" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Create Account
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="switch-text">
+                            Already have an account?
+                            <label for="login-tab">Login</label>
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="card-footer">
+                <i class="fa-solid fa-shield-halved"></i>
+                Your information is handled securely.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
